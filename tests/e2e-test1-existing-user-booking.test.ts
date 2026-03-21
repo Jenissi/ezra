@@ -32,7 +32,7 @@ test.describe("Existing Users", () => {
   });
 
   test("should be able to book new scans and continue from persisted state of quesitonnaire", async () => {
-    const userEmail = "testC@example.com";
+    const userEmail = "testD@example.com";
     const userPassword = "T3sterQa";
 
     //Login to Ezra.

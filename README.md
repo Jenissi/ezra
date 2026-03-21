@@ -13,20 +13,16 @@ These are my Playwright tests for the take-home exercise for Ezra.
 	# Install playwright browsers
 	npx playwright install
 
-	#Runs the tests, headed and in debug mode
-	DEBUG=pw:api npx playwright test e2e-test --project chromium
+	# To run test1 only
+	DEBUG=pw:api npx playwright test test1 --trace on --project chromium --headed
+
+	# To run test2 only
+	DEBUG=pw:api npx playwright test test2 --trace on --project chromium --headed
 
 	# To show the report
 	npx playwright show-report
 ```
-3. To run the tests individually:
-```sh
-	# To run test1 only
-	DEBUG=pw:api npx playwright test e2e-test1 --project chromium --headed
 
-	# To run test2 only
-	DEBUG=pw:api npx playwright test e2e-test2 --project chromium --headed
-```
 ## The Tests
 
 ### Test 1 - Existing users should be able to book new scans and persist their questionnaire state.

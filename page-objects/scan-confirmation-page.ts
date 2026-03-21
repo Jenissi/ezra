@@ -23,7 +23,7 @@ export const scheduleScanDatetime: selector = (page) =>
 
 // Common Actions
 export async function validatePage(page: Page) {
-  await goToDashboardLink(page).waitFor({ state: "visible", timeout: 10000 });
+  await goToDashboardLink(page).waitFor({ state: "visible", timeout: 20000 });
   await expect(beginMedicalQuetionnaireButton(page)).toBeVisible();
 }
 

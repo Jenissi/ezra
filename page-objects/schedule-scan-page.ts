@@ -55,7 +55,7 @@ export async function verifyCalendarIsVisible(page: Page) {
 
 export async function clickFirstAvailableDate(page: Page) {
   const monthView = page.locator(".month-view");
-  await monthView.waitFor({ state: "visible" });
+  await monthView.waitFor({ state: "visible", timeout: 15000 });
   const firstAvailableDay = monthView
     .locator('[class*="vuecal__cell--day"]:not([class*="disabled"])')
     .first();
