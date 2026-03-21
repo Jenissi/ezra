@@ -14,7 +14,7 @@ These are my Playwright tests for the take-home exercise for Ezra.
 	npx playwright install
 
 	#Runs the tests, headed and in debug mode
-	DEBUG=pw:api npx playwright test e2e-test --project chromium --headed
+	DEBUG=pw:api npx playwright test e2e-test --project chromium
 
 	# To show the report
 	npx playwright show-report
@@ -33,7 +33,7 @@ These are my Playwright tests for the take-home exercise for Ezra.
 
 #### Reason for choosing this test:
 * This part of the highest priority test I listed in the list of [15 test cases](https://docs.google.com/spreadsheets/d/1DJhFSZQFtbT3dgBRuZoKvrBTykFZE35XqL1po4j7M4E/edit?usp=sharing).
-* Focuses on specific subsets of the scenarios outlined in top test. (Row2 of the [google sheets]((https://docs.google.com/spreadsheets/d/1DJhFSZQFtbT3dgBRuZoKvrBTykFZE35XqL1po4j7M4E/edit?usp=sharing))).
+* Focuses on specific subsets of the scenarios outlined in top test. (Row2 in the test cases).
 * Gives a glimpse of my approach to test automation, framework architecture, and Playwright best practices.
 
 #### Trade-offs and Assumptions

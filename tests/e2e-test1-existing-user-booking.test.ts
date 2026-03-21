@@ -70,10 +70,12 @@ test.describe("Existing Users", () => {
       .ccCardNumberInputBox(page)
       .fill("4242 4242 4242 4242");
     await paymentPlanPage.ccExpirationInputBox(page).fill("01/36");
-    await paymentPlanPage.ccCvcInputBox(page).fill("321");
+    await paymentPlanPage
+      .ccCvcInputBox(page)
+      .pressSequentially("321", { delay: 100 });
     await paymentPlanPage
       .ccZipCodeInputBox(page)
-      .pressSequentially("90210", { delay: 50 });
+      .pressSequentially("90210", { delay: 100 });
     await paymentPlanPage.continueButton(page).click();
 
     //On the Scan Confirmation page, verify date, time, and center's name are reflected.
