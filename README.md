@@ -42,6 +42,7 @@ These are my Playwright tests for the take-home exercise for Ezra.
 * Or develop tools in the code to make UI testing easier.  (ie complete an entire questionnaire using one endpoint)
 * If running tests asynchronously, would need unique test users to avoid overlap.
 * I can see these UI tests becoming long monolithic tests, instead of short and quick tests. (More suceptible to failures and  ongoing maintenance)
+* Other future work would be to create functions for common actions, for ex selecting a scan, or filling out a payment method etc.
 
 
 ### Test 2 - Users should not be able to look up other users questionnaire responses.
